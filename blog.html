@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blog</title>
+    <link rel="stylesheet" href="styles/blog.css">
+    <link rel="icon" href="images/icon-api.svg">
+</head>
+<body>
+    <header class="head">
+  <img src="images/logo-dark.svg" alt="Digitalbank logo" class="logo">
+<div class="mobile-menu" id="mobileMenu">
+  <ul>
+    <li><a href="index.html">Home</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+</div>
+<div class="right-side">
+  <button class="menu-btn" id="menuBtn">
+    <span></span>
+    <span></span>
+    <span></span>
+  </button>
+   <button class="top-button">Request Invite</button>
+  </div>
+</header>
+
+<section class="blog-hero">
+  <h1>Blog</h1>
+  <p>Welcome to our blog! Here you'll find the latest articles and insights on digital banking, personal finance, and more. Stay informed and empowered with our expert tips and advice.</p>
+</section>
+
+<section class="blog-filters">
+  <button class="filter-btn active" data-category="All">All</button>
+  <button class="filter-btn" data-category="Saving">Savings</button>
+  <button class="filter-btn" data-category="Mortgage">Mortgage</button>
+  <button class="filter-btn" data-category="Banking">Banking</button>
+</section>
+
+<section id="blog-container">
+
+</section>
+
+<section class="footer" id="contact">
+  <div class="pc-footer">
+  <img class="logo" src="images/logo-light.svg">
+  <div class="logos">
+    <img src="images/icon-facebook.svg">
+    <img src="images/icon-youtube.svg">
+    <img src="images/icon-twitter.svg">
+    <img src="images/icon-pinterest.svg">
+    <img src="images/icon-instagram.svg">
+  </div>
+  </div>
+  <div class="pc-footer-links">
+    <p>About Us</p>
+    <p>Contact</p>
+    <p>Blog</p>
+    <p>Support</p>
+    <p>Privacy Policy</p>
+  </div>
+  <div class="pc-footer2">
+  <button>Request Invite</button>
+
+  <p> © Digitalbank. All Rights Reserved</p>
+  </div>
+</section>
+
+<!-- Invite Modal -->
+<div class="invite-modal" id="inviteModal">
+  <div class="invite-backdrop"></div>
+
+  <div class="invite-content">
+    <button class="close-modal" id="closeInvite">×</button>
+
+    <h2>Request an Invite</h2>
+    <p>Enter your email and we’ll notify you when access is available.</p>
+
+    <form class="invite-form">
+      <input
+        type="email"
+        placeholder="Email address"
+        required
+      />
+      <button type="submit">Submit</button>
+    </form>
+  </div>
+</div>
+
+</body>
+<script type="module" src="js/blog.js"></script>
+</html>

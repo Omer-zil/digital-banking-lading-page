@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mortgage Calculator</title>
+    <link rel="stylesheet" href="styles/calculator.css">
+    <link rel="icon" type="images/png" href="images/favicon-32x32.png">
+</head>
+<body>
+
+<div class="main">
+
+    <!-- LEFT SIDE -->
+    <div class="left-side">
+
+        <h2>Mortgage Calculator</h2>
+        <button class="clearButton" onclick="clearAll()">Clear all</button>
+
+        <form>
+
+            <label>Mortgage Amount</label>
+            <div class="input-wrapper">
+                <span class="prefix">£</span>
+                <input class="js-amount" type="text" required>
+            </div>
+
+            <label>Mortgage Term</label>
+            <div class="input-wrapper2">
+                <span class="prefix2">years</span>
+                <input class="js-year" type="text">
+            </div>
+
+            <label>Interest Rate</label>
+            <div class="input-wrapper3">
+                <span class="prefix3">%</span>
+                <input class="js-rate" type="text">
+            </div>
+
+            <p class="typess">Mortgage Type:</p>
+
+            <label class="choice">
+                <input type="radio" name="mortgage-type" value="repayment" class="js-type-repay">
+                Repayment
+            </label>
+
+            <label class="choice">
+                <input type="radio" name="mortgage-type" value="interest" class="js-type-interest" checked>
+                Interest Only
+            </label>
+
+            <button class="calculateButton" type="button" onclick="calculateMortgage()">
+                <img src="images/icon-calculator.svg"> Calculate Repayments
+            </button>
+
+        </form>
+    </div>
+
+    <!-- RIGHT SIDE -->
+    <div class="result-box">
+        <p class="placeholder">
+            <img src="images/illustration-empty.svg">
+            Results shown here...<br>
+            <span class="niw">
+                Complete the form and click "calculate repayments" to see the results.
+            </span>
+        </p>
+        <div class="js-result"></div>
+    </div>
+
+</div>
+
+<script src="js/calculator.js"></script>
+
+</body>
+</html>
